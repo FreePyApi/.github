@@ -1,24 +1,28 @@
-# YOUR_ORG_NAME
+<div align="center">
+  <h1>FreePyApi</h1>
+  
+  <a href="https://github.com/FreePyApi/FreeApi/blob/main/LICENSE"><img alt="GitHub License" src="https://img.shields.io/github/license/FreePyApi/FreeApi"></a>
+  <a href="https://github.com/FreePyApi/FreeApi/releases"><img alt="GitHub Release" src="https://img.shields.io/github/v/release/FreePyApi/FreeApi"></a>
+  <a href="https://github.com/FreePyApi/FreeApi/releases"><img alt="GitHub Downloads (all assets, all releases)" src="https://img.shields.io/github/downloads/FreePyApi/FreeApi/total"></a>
+  <a href="https://github.com/FreePyApi/FreeApi/stargazers"><img alt="GitHub Org's stars" src="https://img.shields.io/github/stars/FreePyApi"></a>
+</div>
 
-Welcome to **YOUR_ORG_NAME**.
+FreePyApi is a free and open-source API that provides access to various data and services. It is designed to be easy to use and integrate into your applications.
 
-We build and maintain open-source projects focused on reliability, developer experience, and practical tooling.
+## Contributors
 
-## What We Work On
+<a href="https://github.com/FreePyApi/FreeApi/graphs/contributors">
+  <img alt="List of contributors to this repository" src="https://contrib.rocks/image?repo=FreePyApi/FreeApi" />
+</a>
 
-- APIs and backend services
-- Developer tooling and automation
-- Infrastructure and deployment workflows
+## Documentation
 
-## Get Involved
+For detailed documentation on how to use FreePyApi, please visit our [Documentation](https://freeapi.szabee.me/docs).
 
-- Browse repositories and good-first-issue labels
-- Open issues for bugs and feature requests
-- Join discussions and contribute improvements
+## License
 
-## Useful Links
+This project is licensed under the Apache License 2.0 - see the [LICENSE](LICENSE) file for details.
 
-- Website: https://example.com
-- Documentation: https://docs.example.com
-- Community: https://github.com/orgs/YOUR_ORG_NAME/discussions
-- Security contact: security@example.com
+## Contact
+
+If you have any questions or suggestions, feel free to contact us at [freepyapi@szabee.me](mailto:freepyapi@szabee.me) or ask the community on our [GitHub Discussions](https://github.com/FreePyApi/FreeApi/discussions), we also respond there!
